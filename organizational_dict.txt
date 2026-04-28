@@ -6,7 +6,6 @@ organizational routines and procedures
 Institutionalized knowledge
 software
 databases
-﻿label
 3DP
 AA
 AAL
